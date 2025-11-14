@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulumi Static Website Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Pulumi Static Website Lab</h1>
+            <p class="subtitle">Deployed with AWS S3 + CloudFront via Pulumi CI/CD</p>
+        </header>
+        
+        <main>
+            <section class="card">
+                <h2>Welcome!</h2>
+                <p>This static website demonstrates infrastructure as code using:</p>
+                <ul>
+                    <li>✅ <strong>Pulumi</strong> - Infrastructure as Code</li>
+                    <li>✅ <strong>AWS S3</strong> - Static file hosting</li>
+                    <li>✅ <strong>CloudFront</strong> - Content Delivery Network</li>
+                    <li>✅ <strong>GitHub Actions</strong> - CI/CD Pipeline</li>
+                    <li>✅ <strong>Pulumi ESC</strong> - Environment, Secrets, and Configuration</li>
+                    <li>✅ <strong>OIDC</strong> - Secure authentication without long-lived credentials</li>
+                </ul>
+            </section>
+            
+            <section class="card">
+                <h2>📋 Lab Components</h2>
+                <div class="grid">
+                    <div class="feature">
+                        <h3>Infrastructure</h3>
+                        <p>S3 bucket with CloudFront distribution for global content delivery</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Automation</h3>
+                        <p>GitHub Actions pipelines for deployment and destruction</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Security</h3>
+                        <p>OIDC-based authentication via Pulumi ESC</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Monitoring</h3>
+                        <p>Pulumi Cloud dashboard for stack management</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="card info">
+                <h2>ℹ️ Deployment Information</h2>
+                <p><strong>Deployed:</strong> <span id="datetime"></span></p>
+                <p><strong>Status:</strong> <span class="status-badge">Active</span></p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Lab 7: Pulumi DevOps Solutions | Cloud Computing</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

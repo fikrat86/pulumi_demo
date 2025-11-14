@@ -1,0 +1,6 @@
+name: static-website-s3-cloudfront
+runtime: 
+  name: python
+  options:
+    virtualenv: venv
+description: A static website hosted on AWS S3 with CloudFront CDN

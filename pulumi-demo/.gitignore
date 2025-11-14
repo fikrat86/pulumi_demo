@@ -1,0 +1,34 @@
+# ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ignore OS files
+.DS_Store
+Thumbs.db
+
+# ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ignore Pulumi files (keep them in source control but listed for reference)
+# We'll keep these files but you might want to ignore them in some cases
+# .pulumi/
+
+# ignore environment files
+.env
+.env.local
+
+# ignore log files
+*.log
+
+# ignore build artifacts
+dist/
+build/
+*.egg-info/

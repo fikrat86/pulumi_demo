@@ -1,0 +1,28 @@
+# Pulumi ESC Environment Configuration Example
+# 
+# This file shows the structure of a Pulumi ESC environment
+# You need to create this in the Pulumi Cloud Console at:
+# https://app.pulumi.com/[your-org]/settings/environments
+#
+# Environment name: aws-dev-oidc
+
+values:
+  aws:
+    login:
+      fn::open::aws-login:
+        oidc:
+          # GitHub OIDC configuration
+          roleArn: arn:aws:iam::YOUR_AWS_ACCOUNT_ID:role/GitHubActionsRole
+          sessionName: pulumi-environments-session
+          duration: 1h
+  
+  # Environment variables that will be available
+  environmentVariables:
+    AWS_ACCESS_KEY_ID: ${aws.login.accessKeyId}
+    AWS_SECRET_ACCESS_KEY: ${aws.login.secretAccessKey}
+    AWS_SESSION_TOKEN: ${aws.login.sessionToken}
+    AWS_REGION: us-east-1
+  
+  # Pulumi configuration
+  pulumiConfig:
+    aws:region: us-east-1
